@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.taggedskinclinic.com/#karla",
+  "name": "Karla",
+  "familyName": "TO CONFIRM",
+  "jobTitle": "Founder and advanced electrolysis practitioner",
+  "worksFor": {
+    "@id": "https://www.taggedskinclinic.com/#clinic"
+  },
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "VTCT qualification",
+    "name": "TO CONFIRM (exact VTCT qualification title and level)"
+  },
+  "description": "Karla went from DPN client to certified practitioner in advanced electrolysis for skin tags, milia, blood spots, thread veins and DPN."
+}

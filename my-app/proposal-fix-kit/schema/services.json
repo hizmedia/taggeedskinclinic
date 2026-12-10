@@ -1,0 +1,186 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "DPN removal",
+    "serviceType": "DPN removal",
+    "url": "https://www.taggedskinclinic.com/treatments/dpn-removal",
+    "areaServed": "London",
+    "provider": {
+      "@id": "https://www.taggedskinclinic.com/#clinic"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "DPN consultation",
+        "price": "30",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787232"
+      },
+      {
+        "@type": "Offer",
+        "name": "40-minute DPN removal",
+        "price": "140",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787258"
+      },
+      {
+        "@type": "Offer",
+        "name": "60-minute DPN removal",
+        "price": "220",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787271"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Skin tag removal",
+    "serviceType": "Skin tag removal",
+    "url": "https://www.taggedskinclinic.com/treatments/skin-tag-removal",
+    "areaServed": "London",
+    "provider": {
+      "@id": "https://www.taggedskinclinic.com/#clinic"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Skin blemish consultation",
+        "price": "30",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25786866"
+      },
+      {
+        "@type": "Offer",
+        "name": "One blemish",
+        "price": "60",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25786992"
+      },
+      {
+        "@type": "Offer",
+        "name": "15-minute blemish removal",
+        "price": "140",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787084"
+      },
+      {
+        "@type": "Offer",
+        "name": "30-minute blemish removal",
+        "price": "220",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787101"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Milia removal",
+    "serviceType": "Milia removal",
+    "url": "https://www.taggedskinclinic.com/treatments/milia-removal",
+    "areaServed": "London",
+    "provider": {
+      "@id": "https://www.taggedskinclinic.com/#clinic"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Skin blemish consultation",
+        "price": "30",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25786866"
+      },
+      {
+        "@type": "Offer",
+        "name": "One blemish",
+        "price": "60",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25786992"
+      },
+      {
+        "@type": "Offer",
+        "name": "15-minute blemish removal",
+        "price": "140",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787084"
+      },
+      {
+        "@type": "Offer",
+        "name": "30-minute blemish removal",
+        "price": "220",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787101"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Blood spot removal",
+    "serviceType": "Blood spot removal",
+    "url": "https://www.taggedskinclinic.com/treatments/blood-spot-removal",
+    "areaServed": "London",
+    "provider": {
+      "@id": "https://www.taggedskinclinic.com/#clinic"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Skin blemish consultation",
+        "price": "30",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25786866"
+      },
+      {
+        "@type": "Offer",
+        "name": "One blemish",
+        "price": "60",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25786992"
+      },
+      {
+        "@type": "Offer",
+        "name": "15-minute blemish removal",
+        "price": "140",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787084"
+      },
+      {
+        "@type": "Offer",
+        "name": "30-minute blemish removal",
+        "price": "220",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787101"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Thread vein removal",
+    "serviceType": "Thread vein removal",
+    "url": "https://www.taggedskinclinic.com/treatments/thread-vein-removal",
+    "areaServed": "London",
+    "provider": {
+      "@id": "https://www.taggedskinclinic.com/#clinic"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "15-minute blemish removal",
+        "price": "140",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787084"
+      },
+      {
+        "@type": "Offer",
+        "name": "30-minute blemish removal",
+        "price": "220",
+        "priceCurrency": "GBP",
+        "url": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking?offerItemId=s:25787101"
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "HealthAndBeautyBusiness",
+    "BeautySalon"
+  ],
+  "@id": "https://www.taggedskinclinic.com/#clinic",
+  "name": "Tagged Skin Clinic",
+  "url": "https://www.taggedskinclinic.com/",
+  "telephone": "+447715061470",
+  "email": "TO CONFIRM (bajanskincare@gmail.com today; a domain address is recommended)",
+  "logo": "https://www.taggedskinclinic.com/logo.png",
+  "image": "https://www.taggedskinclinic.com/images/karla-treating.jpg",
+  "priceRange": "£30 to £220",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "98 Crawford Street",
+    "addressLocality": "London",
+    "postalCode": "W1H 2HL",
+    "addressCountry": "GB"
+  },
+  "geo": "TO CONFIRM (take from the Google Business Profile pin once set up)",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "10:00",
+      "closes": "17:00"
+    }
+  ],
+  "founder": {
+    "@id": "https://www.taggedskinclinic.com/#karla"
+  },
+  "sameAs": [
+    "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2",
+    "https://www.instagram.com/skintag.free/",
+    "https://www.tiktok.com/@skintag.free",
+    "https://www.facebook.com/profile.php?id=61565348305560",
+    "TO CONFIRM: Google Business Profile URL once set up"
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": "https://www.fresha.com/a/tagged-skin-clinic-central-london-w1-london-98-crawford-street-uryordv2/booking"
+  }
+}
