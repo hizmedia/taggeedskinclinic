@@ -377,8 +377,8 @@ export default function Report() {
             <h1>Your market, mapped<br />before we spend <em>a pound.</em></h1>
             <p className="lede">Before any proposal, we read every page of taggedskinclinic.com the way Google does, checked your Fresha listing against the venues it&apos;s ranked beside, and looked at what London clinics charge for DPN removal. Here&apos;s where you stand today, and where the quickest wins are.</p>
             <div className="hero-cta">
-              <MagneticLink className="btn" onClick={() => selectTab("next")}>See the plan &amp; pricing</MagneticLink>
-              <span className="hero-cta-note">Two levels from £1,000, booking stays on Fresha</span>
+              <MagneticLink className="btn" onClick={() => selectTab("next")}>See the plan</MagneticLink>
+              <span className="hero-cta-note">Two levels, booking stays on Fresha</span>
             </div>
             <div className="stat-bar">
               <div className="stat"><CountUp value={27} className="num" /><div className="label">Pages crawled</div><div className="foot">Every URL in your sitemap, read as raw HTML</div></div>
@@ -925,11 +925,11 @@ export default function Report() {
               <div className="sec-head">
                 <div className="eyebrow">Pick your level</div>
                 <h2>Two ways to rebuild.</h2>
-                <p>A one-off price for the build, then optional maintenance at £100 a month. Booking stays on your Fresha, so there&apos;s no booking system to pay for.</p>
+                <p>A one-off build, with maintenance after launch only if you want it. Booking stays on your Fresha, so there&apos;s no booking system to pay for.</p>
               </div>
             </div>
 
-            <div className="scope-note">Both levels replace the current Squarespace site with a fast, server-rendered rebuild in your brand, fix every critical issue in this audit and link every price to Fresha. Maintenance after launch is optional, at £100 a month.</div>
+            <div className="scope-note">Both levels replace the current Squarespace site with a fast, server-rendered rebuild in your brand, fix every critical issue in this audit and link every price to Fresha. Maintenance after launch is optional.</div>
 
             <div className={`pkg-grid${pkgGridReveal.inView ? " in-view" : ""}`} data-mode="monthly" ref={pkgGridReveal.ref}>
               <Spotlight className="pkg-card">
@@ -937,17 +937,6 @@ export default function Report() {
                 <div className="pkg-name">Basic pages</div>
                 <div className="pkg-title">New website, core pages</div>
                 <div className="pkg-desc">Your new homepage plus the pages every client needs, built in your brand, with the audit&apos;s critical fixes done.</div>
-                <div className="pkg-price-block">
-                  <div className="pkg-price-row">
-                    <div className="pkg-price-label">One-off</div>
-                    <div className="pkg-price-value">£1,000</div>
-                  </div>
-                  <div className="pkg-price-row">
-                    <div className="pkg-price-label">Then, optional</div>
-                    <div className="pkg-price-value accent">£100<small>/mo</small></div>
-                    <div className="pkg-price-note">Maintenance after launch, only if you want it</div>
-                  </div>
-                </div>
 
                 <div className="pkg-group">Design &amp; build</div>
                 <ul className="pkg-check">
@@ -971,17 +960,6 @@ export default function Report() {
                 <div className="pkg-name">SEO pages</div>
                 <div className="pkg-title">Website + treatment pages</div>
                 <div className="pkg-desc">Everything in Basic, plus a page for each treatment written to be found, like the five examples linked from the homepage mock.</div>
-                <div className="pkg-price-block">
-                  <div className="pkg-price-row">
-                    <div className="pkg-price-label">One-off</div>
-                    <div className="pkg-price-value">£1,500</div>
-                  </div>
-                  <div className="pkg-price-row">
-                    <div className="pkg-price-label">Then, optional</div>
-                    <div className="pkg-price-value accent">£100<small>/mo</small></div>
-                    <div className="pkg-price-note">Maintenance after launch, only if you want it</div>
-                  </div>
-                </div>
 
                 <div className="pkg-group">Everything in Basic, plus</div>
                 <ul className="pkg-check">
@@ -1017,7 +995,7 @@ export default function Report() {
               <details className="acc">
                 <summary>Do we have to pay monthly?<span className="plus">+</span></summary>
                 <div className="acc-body">
-                  <p>No. The build is a one-off price. Maintenance after launch is optional at £100 a month, so you only pay for ongoing care if you want it.</p>
+                  <p>No. The build is a one-off. Maintenance after launch is optional, so you only pay for ongoing care if you want it.</p>
                 </div>
               </details>
               <details className="acc">
@@ -1164,17 +1142,7 @@ export default function Report() {
               <div className="hz-feature-inner">
                 <div className="hz-flourish">Let&apos;s make it official.</div>
                 <h3>The recommended level is SEO pages.</h3>
-                <p>People search for DPN and skin tag removal by name, and the pages that should win those searches are the copied ones. SEO pages gives each of your five treatments its own page, priced and answered, on top of the new homepage, with booking staying on Fresha. Basic pages is £1,000 if you&apos;d rather start smaller.</p>
-                <div className="hz-price-row">
-                  <div>
-                    <div className="hz-price-tag">SEO pages, one-off</div>
-                    <div className="hz-price">£1,500</div>
-                  </div>
-                  <div>
-                    <div className="hz-price-tag">Optional maintenance</div>
-                    <div className="hz-price">£100<small>/mo</small></div>
-                  </div>
-                </div>
+                <p>People search for DPN and skin tag removal by name, and the pages that should win those searches are the copied ones. SEO pages gives each of your five treatments its own page, priced and answered, on top of the new homepage, with booking staying on Fresha. Basic pages is there if you&apos;d rather start smaller.</p>
                 <button type="button" className="hz-btn" onClick={() => selectTab("next")}>See both levels</button>
               </div>
             </div>

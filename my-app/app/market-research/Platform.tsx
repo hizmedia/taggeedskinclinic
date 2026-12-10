@@ -321,15 +321,15 @@ export default function Platform() {
           <div className="nc-proof">
             <div className="nc-proof-img" style={{ backgroundImage: "url(/clinic-images/karla-clinic.jpg)" }} />
             <ul className="fix-list in-view nc-proof-list">
-              <li><b>Basic pages, £1,000:</b> Home, About Karla, Prices, FAQs and Visit us, plus a privacy policy and terms page in the clinic&apos;s name</li>
-              <li><b>SEO pages, £1,500:</b> all of that, plus DPN, skin tag, milia, blood spot and thread vein removal pages, each with prices, FAQs and its own schema</li>
+              <li><b>Basic pages:</b> Home, About Karla, Prices, FAQs and Visit us, plus a privacy policy and terms page in the clinic&apos;s name</li>
+              <li><b>SEO pages:</b> all of that, plus DPN, skin tag, milia, blood spot and thread vein removal pages, each with prices, FAQs and its own schema</li>
               <li><b>Both:</b> every Book button opens the right Fresha service; nothing to migrate</li>
               <li><b>Both:</b> all 27 old addresses redirected, and the lead-generation and store pages retired</li>
               <li><b>Both:</b> unique titles and descriptions, LocalBusiness schema, tap-to-call phone and your logo as the site icon</li>
               <li><b>Both:</b> fast, server-rendered pages with resized photos and real alt text</li>
             </ul>
           </div>
-          <div className="scope-note">To confirm at scoping: which before and after photos you have client consent to use; where the domain is managed today; whether you&apos;d like the optional £100 a month maintenance; whether you&apos;d like an email address on your own domain in place of Gmail; and your licence details for the footer, if you&apos;d like them shown.</div>
+          <div className="scope-note">To confirm at scoping: which before and after photos you have client consent to use; where the domain is managed today; whether you&apos;d like optional maintenance after launch; whether you&apos;d like an email address on your own domain in place of Gmail; and your licence details for the footer, if you&apos;d like them shown.</div>
         </div>
       </section>
     </div>
